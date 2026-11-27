@@ -1,5 +1,5 @@
 <h1 align="center">Ardhanarieswarar A</h1>
-<h3 align="center">Software Developer | Machine Learning Engineer (Aspiring) | Security Researcher</h3>
+<h3 align="center">Software Developer | Machine Learning Engineer (Aspiring)</h3>
 
 <p align="center">
   Building real-time AI systems, financial market automation, and secure web applications — B.Tech Information Technology, PSG College of Technology.
