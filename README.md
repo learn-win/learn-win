@@ -15,11 +15,10 @@
 
 ## About
 
-- Currently building automated tracking systems for Indian stock indices (Nifty 50, Bank Nifty) with technical analysis logic
-- Working on Machine Learning Engineering — transformer architectures, computer vision, and quantized edge-inference pipelines
-- Background in web application security — penetration testing, vulnerability research, and responsible disclosure
-- Reported a confirmed Insecure Data Transport vulnerability (cleartext transmission of sensitive data) affecting OpenAI
-- Interested in TradingView integrations and AFL (AmiBroker Formula Language) coding for financial market analysis
+- Building end-to-end Machine Learning pipelines — from raw data curation and mathematical feature engineering to custom PyTorch Transformers and quantized edge deployment
+- Developing automated tracking systems for Indian stock indices (Nifty 50, Bank Nifty) with technical analysis logic, TradingView integrations, and AFL (AmiBroker Formula Language)
+- Background in web application security — penetration testing, vulnerability research, and responsible disclosure (reported a confirmed Insecure Data Transport vulnerability affecting OpenAI)
+- Focused on disciplined engineering: leak-free validation, honest benchmarking, reproducible documentation, and taking research prototypes all the way to real hardware
 
 ---
 
@@ -27,28 +26,30 @@
 
 **Languages:** Java, Kotlin, JavaScript, Python
 
-**Frameworks and Libraries:** Node.js, React.js, Flutter, PyTorch, OpenCV, ONNX
+**Frameworks and Libraries:** Node.js, React.js, Flutter, PyTorch, OpenCV, ONNX, ONNX Runtime, scikit-learn
 
 **Databases:** MySQL, Firebase
 
 **Security Tools:** Burp Suite, manual penetration testing methodology
 
-**Machine Learning & Edge AI:** Transformer encoders, self-attention mechanisms, facial landmark detection (Dlib), spatial-temporal feature extraction, model quantization (ONNX), Raspberry Pi deployment
+**Machine Learning & Edge AI:** Transformer encoders, multi-head self-attention, facial landmark detection (Dlib 68-point), spatiotemporal feature engineering (EAR, MAR, Head Tilt, PERCLOS), Stratified Group K-Fold validation, model quantization (ONNX), Raspberry Pi deployment
 
 ---
 
 ## AI / Machine Learning Project
 
-### Driver Drowsiness Detection (2026)
-Repository: [github.com/learn-win/Driver-Drowsy-Detection-2026](https://github.com/learn-win/Driver-Drowsy-Detection-2026)
+### Driver Drowsiness Detection — The VBFL Pipeline (2026)
+Repository: [github.com/learn-win/Driver-Drowsy-Detection-2026](https://github.com/learn-win/Driver-Drowsy-Detection-2026)  
+*Research project carried out under the guidance of [Dr. Shymala Gowri Selvaganapathy](https://www.linkedin.com/in/dr-shymala-gowri-selvaganapathy-4b488b14/), Assistant Professor, PSG College of Technology.*
 
-A real-time driver fatigue detection system that classifies alertness state (alert or drowsy) from live video feeds.
+An end-to-end, real-time driver fatigue detection system (**VBFL** — *Video-Based Fatigue Learning*) that classifies driver alertness (`Alert` vs. `Drowsy`) from live video feeds without relying on heavy pixel-based 3D-CNNs.
 
-Technical implementation:
-- Built a Transformer-based deep learning model in PyTorch using self-attention mechanisms to capture long-range spatial-temporal dependencies across video frames
-- Trained and validated on the YawDD (Yawning Detection Dataset), which contains diverse driver video sequences for fatigue analysis
-- Engineered a facial landmark extraction pipeline using OpenCV and Dlib to track eye aspect ratio and mouth opening ratio as physical fatigue indicators
-- Quantized the trained model using Open Neural Network Exchange (ONNX) and deployed it on a Raspberry Pi for edge inference, currently achieving ~61% accuracy as a baseline deployment benchmark undergoing further optimization
+**End-to-End Implementation:**
+- **Dataset Curation & Quality Control:** Filtered 350+ raw YawDD dashboard videos down to a clean experimental cohort of **40 unique subjects and 171 videos** (`FemaleNoGlasses` / `MaleNoGlasses`, minimum 3 sessions per driver) and standardized frame rates to **20 FPS**
+- **Mathematical Feature Engineering:** Built a frame-by-frame `dlib` 68-point facial landmark pipeline extracting four continuous fatigue indicators — **EAR** (Eye Aspect Ratio), **MAR** (Mouth Aspect Ratio), **Head Tilt**, and **PERCLOS** — grouped into **16-frame sliding windows** (`0.8 s` temporal context, `[Batch, 16, 4]`)
+- **Custom Transformer Architecture:** Implemented **VBFL** in PyTorch (inspired by VBFLLFA, *IEEE T-ITS 2024*) using a trainable CSP spatial projection layer, a **2-layer, 4-head Transformer Encoder**, Global Average Pooling, and a regularized MLP classification head
+- **Leak-Free Validation & Imbalance Handling:** Enforced **5-Fold Stratified Group K-Fold** grouped strictly by `subject_id` so no driver's face appears in both training and validation splits; applied training-fold-only `StandardScaler`, class-weighted `BCEWithLogitsLoss` (`pos_weight`), early stopping, and **video-level majority voting**
+- **Benchmarking & Edge Deployment:** Achieved **61.40% accuracy** with **65.08% Drowsy recall** on unseen-subject splits (prioritizing fatigue sensitivity in safety-critical driving contexts), and exported/quantized the model using **ONNX** for **Raspberry Pi** edge inference
 
 This is my primary AI/ML project — linked above and pinned on my profile for visibility.
 
