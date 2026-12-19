@@ -48,7 +48,7 @@ Technical implementation:
 - Built a Transformer-based deep learning model in PyTorch using self-attention mechanisms to capture long-range spatial-temporal dependencies across video frames
 - Trained and validated on the YawDD (Yawning Detection Dataset), which contains diverse driver video sequences for fatigue analysis
 - Engineered a facial landmark extraction pipeline using OpenCV and Dlib to track eye aspect ratio and mouth opening ratio as physical fatigue indicators
-- Quantized the trained model using Open Neural Network Exchange (ONNX) and deployed it on a Raspberry Pi for edge inference, currently achieving ~58% accuracy as a baseline deployment benchmark undergoing further optimization
+- Quantized the trained model using Open Neural Network Exchange (ONNX) and deployed it on a Raspberry Pi for edge inference, currently achieving ~61% accuracy as a baseline deployment benchmark undergoing further optimization
 
 This is my primary AI/ML project — linked above and pinned on my profile for visibility.
 
