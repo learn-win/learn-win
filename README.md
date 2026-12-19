@@ -18,8 +18,6 @@
 - Building end-to-end Machine Learning pipelines — from raw data curation and mathematical feature engineering to custom PyTorch Transformers and quantized edge deployment
 - Developing automated tracking systems for Indian stock indices (Nifty 50, Bank Nifty) with technical analysis logic, TradingView integrations, and AFL (AmiBroker Formula Language)
 - Background in web application security — penetration testing, vulnerability research, and responsible disclosure (reported a confirmed Insecure Data Transport vulnerability affecting OpenAI)
-- Focused on disciplined engineering: leak-free validation, honest benchmarking, reproducible documentation, and taking research prototypes all the way to real hardware
-
 ---
 
 ## Technical Skills
