@@ -16,7 +16,7 @@
 ## About
 
 - Currently building automated tracking systems for Indian stock indices (Nifty 50, Bank Nifty) with technical analysis logic
-- Working on Machine Learning Engineering — transformer architectures, computer vision, and real-time inference pipelines
+- Working on Machine Learning Engineering — transformer architectures, computer vision, and quantized edge-inference pipelines
 - Background in web application security — penetration testing, vulnerability research, and responsible disclosure
 - Reported a confirmed Insecure Data Transport vulnerability (cleartext transmission of sensitive data) affecting OpenAI
 - Interested in TradingView integrations and AFL (AmiBroker Formula Language) coding for financial market analysis
@@ -27,13 +27,13 @@
 
 **Languages:** Java, Kotlin, JavaScript, Python
 
-**Frameworks and Libraries:** Node.js, React.js, Flutter, PyTorch, OpenCV
+**Frameworks and Libraries:** Node.js, React.js, Flutter, PyTorch, OpenCV, ONNX
 
 **Databases:** MySQL, Firebase
 
 **Security Tools:** Burp Suite, manual penetration testing methodology
 
-**Machine Learning:** Transformer encoders, self-attention mechanisms, facial landmark detection (Dlib), spatial-temporal feature extraction
+**Machine Learning & Edge AI:** Transformer encoders, self-attention mechanisms, facial landmark detection (Dlib), spatial-temporal feature extraction, model quantization (ONNX), Raspberry Pi deployment
 
 ---
 
@@ -48,7 +48,7 @@ Technical implementation:
 - Built a Transformer-based deep learning model in PyTorch using self-attention mechanisms to capture long-range spatial-temporal dependencies across video frames
 - Trained and validated on the YawDD (Yawning Detection Dataset), which contains diverse driver video sequences for fatigue analysis
 - Engineered a facial landmark extraction pipeline using OpenCV and Dlib to track eye aspect ratio and mouth opening ratio as physical fatigue indicators
-- Optimized the inference pipeline for low latency, supporting real-time alerting suitable for in-vehicle deployment
+- Quantized the trained model using Open Neural Network Exchange (ONNX) and deployed it on a Raspberry Pi for edge inference, currently achieving ~58% accuracy as a baseline deployment benchmark undergoing further optimization
 
 This is my primary AI/ML project — linked above and pinned on my profile for visibility.
 
